@@ -1,0 +1,6 @@
+
+{
+  "name": "Financial Q&A Assistant",
+  "description": "RAG Engine for Financial Documents",
+  "requestFramePermissions": []
+}
